@@ -5,3 +5,28 @@ h1,h2,h3{font-weight:580;letter-spacing:-.045em}h1{font-stretch:100%;font-weight
 @media(max-width:960px){.primary-nav{top:88px;max-height:calc(100dvh - 88px);overflow:auto;align-items:stretch}.services-menu summary{padding:14px 4px;font-size:17px}.services-menu-panel{position:static;width:100%;box-shadow:none;margin:8px 0;grid-template-columns:1fr 1fr}.hero-grid{grid-template-columns:1fr;padding-block:72px 40px;min-height:auto}.hero h1{max-width:14ch}.status-panel{max-width:460px}.faq-layout{gap:35px}.brand img{max-width:185px;height:auto}}
 @media(max-width:640px){.hero h1{font-size:51px}.hero .label{font-size:9px}.hero .lede{font-size:16px}.status-panel{display:none}.hero-grid{padding-top:64px}.hero-stats b{font-size:28px}.hero-stats span{font-size:11px}.delivery-grid article,.delivery-grid article+article{border-left:0;border-top:1px solid var(--line);padding:24px 0}.process-number{margin-bottom:15px}.faq-layout{grid-template-columns:1fr}.services-menu-panel{grid-template-columns:1fr}.section{padding-block:64px}.svc-tile{min-height:0}.motion-switch{font-size:10px;right:10px;bottom:10px}.svc-groups{grid-template-columns:1fr}.row-between{flex-wrap:wrap;gap:20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+
+/* Typography refresh: locally hosted Space Grotesk + Inter */
+@font-face{font-family:'Space Grotesk';src:url('../fonts/space-grotesk-latin-variable.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../fonts/inter-latin-variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+:root{--font:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--heading:'Space Grotesk','Inter',sans-serif}
+body{font-size:16px;line-height:1.75;font-optical-sizing:auto}
+h1,h2,h3,h4{font-family:var(--heading);font-stretch:normal;letter-spacing:-.035em;font-weight:600;line-height:1.12}
+.hero h1{font-family:var(--heading);font-weight:600;letter-spacing:-.055em;font-size:clamp(48px,6.1vw,82px);line-height:1.04;max-width:13ch}
+.hero h1 em{font-style:normal;font-weight:500}
+.hero .lede{font-size:clamp(16px,1.45vw,18px);line-height:1.8;max-width:48ch}
+h2{font-size:clamp(30px,3.2vw,43px);letter-spacing:-.04em}
+.page-hero h1{font-weight:600;letter-spacing:-.045em;font-size:clamp(40px,5.1vw,66px)}
+.lede{font-weight:400;line-height:1.8}.label{font-size:10px;letter-spacing:.15em}
+.primary-nav a,.services-menu summary{font-family:var(--font);font-size:13px;font-weight:500;letter-spacing:-.015em}
+.btn{font-family:var(--font);font-size:13px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
+.svc-tile h3,.project h3{font-family:var(--heading);font-weight:600;font-size:24px;line-height:1.22;letter-spacing:-.035em}
+.card p,.delivery-grid p{font-size:14px;line-height:1.85}.svc-tile .go{font-size:12px}
+.hero-stats b{font-family:var(--heading);font-weight:500;letter-spacing:-.055em;font-size:36px}
+.hero-stats span{font-size:11px;line-height:1.65}.status-panel dd{font-weight:400}.status-panel dt{font-size:11px}
+.delivery-grid h3{font-size:26px;line-height:1.18}.process-number{font-size:10px}
+.faq-list summary{font-family:var(--heading);font-size:20px;font-weight:500;line-height:1.4;letter-spacing:-.025em}
+input,select,textarea,button{font-family:var(--font)}
+.site-footer p,.site-footer li{font-size:13px;line-height:1.9}
+@media(max-width:960px){.primary-nav>a,.services-menu summary{font-size:16px}.hero h1{max-width:15ch}}
+@media(max-width:640px){.hero h1{font-size:clamp(42px,11vw,58px);letter-spacing:-.045em}.hero .label{font-size:8px;letter-spacing:.1em}.hero .lede{font-size:15px}.hero-stats b{font-size:30px}.svc-tile h3{font-size:23px}.page-hero h1{font-size:42px}.btn{white-space:normal;text-align:center}.faq-list summary{font-size:18px}}
