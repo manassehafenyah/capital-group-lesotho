@@ -1,0 +1,12 @@
+name = "capital-group-lesotho"
+main = "worker.mjs"
+compatibility_date = "2026-12-14"
+
+[build]
+command = "node scripts/prepare-worker.cjs"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+not_found_handling = "404-page"
