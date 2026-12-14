@@ -29,7 +29,7 @@
 
   // Project filters
   const grid = document.getElementById('project-grid');
-  if (grid) {
+  if (grid && !grid.hasAttribute('data-enhanced')) {
     const buttons = document.querySelectorAll('[data-filter]'), count = document.getElementById('filter-count');
     buttons.forEach(b => b.addEventListener('click', () => {
       const f = b.dataset.filter; let n = 0;

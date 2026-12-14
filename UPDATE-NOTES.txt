@@ -1,0 +1,7 @@
+Extract this ZIP and upload its contents to the root of the existing GitHub repository. Merge folders and replace matching files. Commit to trigger Cloudflare deployment.
+
+This update includes the modern Projects page, search, combined location and sector filters, empty state, reset, logos, country flags and font assets. It preserves the existing Worker deployment setup.
+
+Checks: UK filter returned Ecobank; nonmatching search showed empty state; Clear filters restored 12 projects. Mobile viewport 390px had no horizontal overflow.
+
+NMDS and Spintex Chemist still use text nameplates pending verified logos.
