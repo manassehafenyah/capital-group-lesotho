@@ -1,0 +1,12 @@
+judiciary: https://judicial.gov.gh/images/logo.png
+lands: https://www.lc.gov.gh/wp-content/uploads/thegem/logos/logo_aec5c90842246e86338170713a2ba481_1x.png
+otr: https://www.otr.tg/wp-content/themes/nesco-child/assets/images/logo-otr.png
+anglogold: https://cdn.sanity.io/files/df9atjo0/production/61727c3df40b9896c7998cd8366b18cc7db6b015.svg
+ecobank: https://www.ecobank.com/img/eco/eco-logo-svg.svg
+gas: http://www.vra.com/src/img/logos/ggas.gif
+lec: https://lec.co.ls/wp-content/uploads/2021/02/logo.png
+slcb: https://slcb.com/admin/gallery/f0f8b586314437d6c31fedc4010b4844.png
+vra: http://www.vra.com/src/img/logo.png
+gnpc: https://www.gnpcghana.com/static/assets/images/logos/site_logo_black.png
+Flags: https://flagcdn.com/
+NMDS and Spintex Chemist use text nameplates pending verified logo files.

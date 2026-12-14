@@ -30,3 +30,13 @@ input,select,textarea,button{font-family:var(--font)}
 .site-footer p,.site-footer li{font-size:13px;line-height:1.9}
 @media(max-width:960px){.primary-nav>a,.services-menu summary{font-size:16px}.hero h1{max-width:15ch}}
 @media(max-width:640px){.hero h1{font-size:clamp(42px,11vw,58px);letter-spacing:-.045em}.hero .label{font-size:8px;letter-spacing:.1em}.hero .lede{font-size:15px}.hero-stats b{font-size:30px}.svc-tile h3{font-size:23px}.page-hero h1{font-size:42px}.btn{white-space:normal;text-align:center}.faq-list summary{font-size:18px}}
+
+/* Client identities and project location badges */
+.project .client-identity{height:112px;background:#fff;border:1px solid #e4e9e2;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:24px;padding:18px}
+.project .client-identity img{max-width:190px;max-height:76px;width:auto;height:auto;object-fit:contain}
+.project .country{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap}
+.project .country-flag{width:24px;height:16px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px #0001}
+.project .client-nameplate{flex-direction:column;gap:2px;background:#f1f5ed}.client-nameplate span{font:600 28px var(--heading);letter-spacing:.08em;color:#24483f}.client-nameplate small{font:11px var(--font);color:#516568}
+.project .meta{gap:10px;flex-wrap:wrap}.project h3{margin-top:20px}
+
+.project .client-dark{background:#064f79}.client-nameplate span{font-size:24px}
